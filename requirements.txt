@@ -1,0 +1,15 @@
+streamlit
+torch
+torchvision
+opencv-python-headless
+pillow
+numpy
+ultralytics
+tqdm
+seaborn>=0.11.0
+pandas
+matplotlib
+pyyaml
+requests
+gTTS
+scikit-learn
